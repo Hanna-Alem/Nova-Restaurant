@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Nova Restaurant</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header>
+        <h1>Nova Restaurant</h1>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact / Reservation</a>
+        </nav>
+      </header>
+      <main>
+    <section class="resform">
+        <h1>Contact & Reservations</h1>
+
+        <form action="">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+            <label for="name">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="phone number">Phone Number: </label>
+            <input type="tel" id="phone" name="phone number" placeholder="+251 912345678" required>
+
+            <label for="date">Date of Reservation:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Time of Reservation: </label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="guests">Number of Guests:</label>
+            <select id="guests" name="guests" required>
+              <option value="" disabled selected>Select</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guest</option>
+              <option value="3">3 Guest</option>
+              <option value="4">4 Guest</option>
+              <option value="5">5 Guest</option>
+              <option value="6">6 Guest</option>
+              <option value="7">7 Guest</option>
+              <option value="8">8 Guest</option>
+              <option value="9">9 Guest</option>
+              <option value="10">10 Guest</option>
+              <option value="11">11 Guest</option>
+              <option value="12">12 Guest</option>
+              <option value="13">13 Guest</option>
+              <option value="14">14 Guest</option>
+              <option value="15">15 Guest</option>
+            </select><br><br>
+
+            <label for="message">Special / Reservation Request:</label>
+            <textarea id="message"rows="3" name="message" placeholder="Any special requests?"></textarea><br><br>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+  </main>
+    <footer>
+        <div class="footerpart">
+          <div class="footersec">
+            <h3>Contact Us</h3>
+            <p>Email: info@nova.com</p>
+            <p>Phone: +251 912 345 678</p>
+            <p>Location: Bole, Addis Ababa, Ethiopia</p>
+          </div>
+          <div class="footersec">
+            <h3>Quick Links</h3>
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="menu.html">Menu</a>
+              <a href="contact.html">Contact</a>
+            </nav>
+          </div>
+    
+        </div>
+    
+        <p> &copy;2025 Nova Restaurant — All Rights Reserved.</p>
+      </footer>
+</body>
+</html>
